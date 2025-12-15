@@ -1,0 +1,62 @@
+// 绿色主题色彩系统
+$--color-primary: #18BC7B;
+$--color-success: #18BC7B;
+$--color-warning: #E6A23C;
+$--color-danger: #F56C6C;
+$--color-error: #F56C6C;
+$--color-info: #909399;
+
+// 主色调渐变
+$--color-primary-light-1: #2FC488;
+$--color-primary-light-2: #46CC95;
+$--color-primary-light-3: #5DD4A2;
+$--color-primary-light-4: #74DCAF;
+$--color-primary-light-5: #8BE4BC;
+$--color-primary-light-6: #A2ECC9;
+$--color-primary-light-7: #B9F4D6;
+$--color-primary-light-8: #D0FCE3;
+$--color-primary-light-9: #E7FFF0;
+
+// 辅助色
+$--color-primary-dark: #14A66D;
+$--color-secondary: #3ED495;
+
+// 背景色
+$--color-bg-primary: #F0F9FF;
+$--color-bg-secondary: #F5FAF7;
+$--color-bg-white: #FFFFFF;
+
+// 文字颜色
+$--color-text-primary: #303133;
+$--color-text-regular: #606266;
+$--color-text-secondary: #909399;
+$--color-text-placeholder: #C0C4CC;
+
+// 边框颜色
+$--border-color-base: #DCDFE6;
+$--border-color-light: #E4E7ED;
+$--border-color-lighter: #EBEEF5;
+$--border-color-extra-light: #F2F6FC;
+
+// 尺寸
+$--border-radius-base: 4px;
+$--border-radius-small: 2px;
+$--border-radius-large: 8px;
+
+// 间距
+$--spacing-small: 8px;
+$--spacing-medium: 16px;
+$--spacing-large: 20px;
+$--spacing-xlarge: 24px;
+
+// 侧边栏 - 白色主题
+$--sidebar-width: 200px;
+$--sidebar-bg-color: #FFFFFF;
+$--sidebar-text-color: #303133;
+$--sidebar-active-bg-color: rgba(24, 188, 123, 0.1);
+$--sidebar-active-text-color: #18BC7B;
+
+// 顶部导航
+$--header-height: 50px;
+$--header-bg-color: #FFFFFF;
+$--header-text-color: #303133;
